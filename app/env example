@@ -1,0 +1,25 @@
+# API / Database
+DATABASE_URL=postgresql+psycopg2://postgres:password@localhost:5432/zoroz
+
+# JWT
+JWT_SECRET_KEY=change-this-secret
+JWT_ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+REFRESH_TOKEN_EXPIRE_DAYS=7
+
+# SMTP (for emails)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USERNAME=your-email@gmail.com
+SMTP_PASSWORD=your-app-password
+SMTP_FROM_EMAIL=your-email@gmail.com
+SMTP_USE_TLS=true
+SMTP_USE_SSL=false
+
+# Radar (optional)
+RADAR_SECRET_KEY=
+RADAR_PUBLISHABLE_KEY=
+
+# Super Admin seed (optional)
+SUPERADMIN_EMAIL=admin@zoroz.com
+SUPERADMIN_PASSWORD=admin123
